@@ -1,0 +1,3 @@
+My AWS credentials:
+Username: admin
+Password: 12345
